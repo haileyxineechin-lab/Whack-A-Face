@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Background tile -->
+  <rect width="64" height="64" rx="15" fill="#232763"/>
+  <circle cx="14" cy="12" r="2" fill="#b9a8ff" opacity=".7"/>
+  <circle cx="8" cy="24" r="1.3" fill="#b9a8ff" opacity=".6"/>
+
+  <!-- Face -->
+  <circle cx="29" cy="37" r="20" fill="#ffd35a"/>
+  <path d="M15 44a20 20 0 0 0 34 0" fill="#f2b93b" opacity=".55"/>
+  <!-- Bump on the head -->
+  <circle cx="22" cy="18.5" r="4.2" fill="#ff8a7a"/>
+  <!-- Dizzy X eyes -->
+  <g stroke="#14173a" stroke-width="3" stroke-linecap="round">
+    <path d="M18 31l6 6M24 31l-6 6"/>
+    <path d="M32 31l6 6M38 31l-6 6"/>
+  </g>
+  <!-- Cheeks -->
+  <circle cx="16" cy="42" r="2.6" fill="#ff6b5e" opacity=".55"/>
+  <circle cx="41" cy="42" r="2.6" fill="#ff6b5e" opacity=".55"/>
+  <!-- "Oof" mouth -->
+  <ellipse cx="28" cy="46" rx="4" ry="4.6" fill="#14173a"/>
+  <ellipse cx="28" cy="48" rx="2.4" ry="1.8" fill="#ff6b5e"/>
+
+  <!-- Impact burst -->
+  <path d="M49 4l3 7 7-3-3 7 7 3-7 3 3 7-7-3-3 7-3-7-7 3 3-7-7-3 7-3-3-7 7 3z"
+        fill="#ff6b5e" stroke="#14173a" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="49" cy="18" r="4" fill="#ffd35a"/>
+  <!-- Motion marks -->
+  <g stroke="#6fe8b8" stroke-width="2.6" stroke-linecap="round">
+    <path d="M39 9l-3-4"/>
+    <path d="M56 31l4 2"/>
+  </g>
+</svg>
