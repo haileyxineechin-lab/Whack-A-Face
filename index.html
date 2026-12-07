@@ -14,6 +14,10 @@
     <header class="top">
       <h1>Stress Buster</h1>
       <p class="lede">Add a face, pick a move, let it out.</p>
+      <div class="me" id="me" hidden>
+        <span>Signed in as <strong id="meName"></strong> &middot; joined <span id="meJoined"></span></span>
+        <button type="button" class="btn secondary small" id="changeName">Change name</button>
+      </div>
     </header>
 
     <main class="layout">
@@ -112,12 +116,36 @@
           <button type="button" class="btn secondary" id="resetBtn">Start over</button>
         </div>
 
-        <p class="fine">Photos stay on this device. Nothing is uploaded.</p>
+        <p class="fine">Photos stay on this device and are never uploaded. Your sign-in name and join date are shown to other players.</p>
       </aside>
     </main>
+
+    <section class="players" aria-labelledby="playersTitle">
+      <div class="players-head">
+        <h2 id="playersTitle">Players</h2>
+        <span class="players-count" id="playersCount"></span>
+      </div>
+      <p class="players-note" id="playersNote">Sign in to see who else is playing.</p>
+      <ul class="players-list" id="playersList"></ul>
+    </section>
+  </div>
+
+  <div class="signin" id="signin" hidden role="dialog" aria-modal="true" aria-labelledby="signinTitle">
+    <form class="signin-card" id="signinForm" novalidate>
+      <h2 id="signinTitle">Welcome to Stress Buster</h2>
+      <p>Key in your name to join. Other players will see your name and the date you joined.</p>
+      <label class="field">Your name
+        <input type="text" id="signinName" maxlength="24" autocomplete="nickname" placeholder="e.g. Hailey" required>
+      </label>
+      <p class="signin-error" id="signinError" role="alert" hidden></p>
+      <button type="submit" class="btn" id="signinBtn">Join</button>
+      <button type="button" class="btn secondary" id="signinCancel" hidden>Cancel</button>
+    </form>
   </div>
 
 
   <script src="script.js"></script>
+  <script type="module" src="players.js"></script>
+  <script type="module" src="players.js"></script>
 </body>
 </html>
